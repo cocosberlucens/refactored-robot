@@ -23,7 +23,9 @@ This ledger tracks the rigorous technical explorations and "Engine Room" labs of
 *   Switched to `.ipynb` format for Colab portability.
 *   Established GitHub origin: `https://github.com/cocosberlucens/unsupervised-robot`.
 *   Migrated `clt_demo.py` to `notebooks/clt_demo.ipynb`.
+*   Created `notebooks/joint_pmf_and_mle_deep_dive.ipynb` — a fresh "Blank Slate" lab on Joint Distributions and Parameter Estimation.
 
-### [Upcoming] ps4ds Chapter 2 Lab
-*   Finalize Act 5 of the ps4ds detour (Parametric vs Nonparametric).
-*   Implement the RMSD comparison between empirical and model distributions.
+### [Upcoming] Joint PMF & MLE Lab
+*   Implement the Joint PMF matrix and Marginalization via Axis Collapse.
+*   Perform a Likelihood Scan to visualize the MLE search process.
+*   Push completed lab to GitHub for Colab access.
